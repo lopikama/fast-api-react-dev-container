@@ -80,4 +80,4 @@ npm run dev
 
 ## 📄 Lizenz
 
-Für dieses Repository ist aktuell keine Lizenz hinterlegt. Bitte bei Bedarf eine `LICENSE`-Datei ergänzen.
+Für dieses Repository ist aktuell keine Lizenz hinterlegt.
