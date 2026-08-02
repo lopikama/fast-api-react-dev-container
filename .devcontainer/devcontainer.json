@@ -2,10 +2,10 @@
   "name": "FastAPI + React Dev Container",
   "build": {
     "dockerfile": "Dockerfile",
-    "context": ".." 
+    "context": ".."
   },
-  "forwardPorts": [8000, 3000],
-  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt || true",
+  "forwardPorts": [8000],
+  "postCreateCommand": "bash .devcontainer/setup.sh",
   "customizations": {
     "vscode": {
       "extensions": [
